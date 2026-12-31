@@ -149,7 +149,11 @@ function Main() {
         <Route
           path="vistaPrevia"
           element={
-            autenticado === true ? <VistaPrevia producto={producto} /> : <Navigate to="/login" />
+            autenticado && producto.idProducto ? (
+              <VistaPrevia producto={producto} />
+            ) : (
+              <Navigate to="/login" />
+            )
           }
         />
         <Route

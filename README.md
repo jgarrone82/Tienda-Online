@@ -14,7 +14,7 @@ This is a monorepo with two workspaces:
 ## Prerequisites
 
 - **Node.js** 20.19+ (LTS recommended)
-- **MongoDB** running locally or a connection string via `MONGODB_URI`
+- **MongoDB** 4.4+ running locally or a connection string via `MONGODB_URI`
 
 ## Getting Started
 
