@@ -1,6 +1,7 @@
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
 import { styled } from '@mui/material/styles';
+import { productImageUrl } from '../utils/productImage';
 
 const StyledVistaContenedor = styled('div')({
   backgroundColor: 'white',
@@ -29,7 +30,7 @@ const VistaPrevia = (props) => {
       <StyledVistaTarjeta>
         <div className="fotografia">
           <StyledImgVista
-            src={new URL('../assets/img/' + imagenUrl, import.meta.url).href}
+            src={productImageUrl(imagenUrl)}
             alt="VistaProducto"
           />
         </div>

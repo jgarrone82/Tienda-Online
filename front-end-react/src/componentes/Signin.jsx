@@ -97,7 +97,7 @@ function Signin() {
             Confirmar Registro
           </button>
 
-          <Link to="login">
+          <Link to="/login">
             <strong className="texto2 cursor">Inicia sesión</strong>
           </Link>
         </form>

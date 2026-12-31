@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { styled } from '@mui/material/styles';
+import { productImageUrl } from '../utils/productImage';
 
 const StyledCard = styled('div')(({ theme }) => ({
   backgroundColor: 'white',
@@ -68,7 +69,7 @@ function ProductoCard(props) {
 
   return (
     <StyledCard key={idProducto}>
-      <img src={new URL('../assets/img/' + imagenUrl, import.meta.url).href} alt="Producto" />
+      <img src={productImageUrl(imagenUrl)} alt="Producto" />
       <Descripcion>
         <ProductoTitulo>{nombreProducto}</ProductoTitulo>
         <CatalogoTexto>

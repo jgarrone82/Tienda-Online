@@ -83,7 +83,7 @@ function Login() {
           <button type="submit" className="boton-inicio">
             Ingresar
           </button>
-          <Link to="signin" className="texto1">
+          <Link to="/signin" className="texto1">
             Eres nuevo? &nbsp;&nbsp;&nbsp;
             <strong className="texto2 cursor">Registrate primero!</strong>
           </Link>

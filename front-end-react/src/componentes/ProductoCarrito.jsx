@@ -1,4 +1,5 @@
 import React from 'react'
+import { productImageUrl } from '../utils/productImage'
 
 const ProductoCarrito = (props) => (
     
@@ -6,7 +7,7 @@ const ProductoCarrito = (props) => (
         return (
                 <div className="carritoDetalle" key={indice}>
                     <div className="foto">
-                        <img src={new URL('../assets/img/' + producto.imagenUrl, import.meta.url).href} className="carritoImg" alt="carritoProducto"/>
+                        <img src={productImageUrl(producto.imagenUrl)} className="carritoImg" alt="carritoProducto"/>
                     </div>
                     <div>
                         <p className="carritoItem"><strong>{producto.nombreProducto}</strong></p>
